@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-27",
-  "center": "u",
+  "date": "2026-11-28",
+  "center": "n",
   "outer": [
-    "a",
+    "c",
+    "d",
     "e",
-    "f",
-    "l",
-    "p",
-    "t"
+    "i",
+    "j",
+    "o"
   ],
   "source": "https://www.dailyspellingbee.com/"
 }
