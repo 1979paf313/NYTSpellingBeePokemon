@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-23",
-  "center": "n",
+  "date": "2026-12-24",
+  "center": "e",
   "outer": [
-    "b",
+    "c",
     "h",
     "i",
-    "l",
-    "o",
-    "t"
+    "m",
+    "n",
+    "y"
   ],
-  "source": "https://www.dailyspellingbee.com/"
+  "source": "https://spellingbeesolver.dev/archive/"
 }
