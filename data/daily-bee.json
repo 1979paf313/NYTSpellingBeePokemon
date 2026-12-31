@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-30",
-  "center": "r",
+  "date": "2026-12-31",
+  "center": "a",
   "outer": [
-    "a",
-    "c",
-    "i",
-    "p",
-    "t",
+    "h",
+    "l",
+    "m",
+    "n",
+    "u",
     "y"
   ],
   "source": "https://www.dailyspellingbee.com/"
